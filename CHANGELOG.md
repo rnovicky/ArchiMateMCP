@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.18.1 (2026-11-30)
+
+* The language in short (in `check_recipe_script`'s description) names what
+  API 3.29.0 adds: `only where` with `and` / `or`, and `incoming none` /
+  `outgoing none`.
+
 ## 1.18.0 (2026-11-28)
 
 * **`delete_script_recipes`** (a write tool, API 3.28.0): deletes all the

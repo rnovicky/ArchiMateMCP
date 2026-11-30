@@ -87,7 +87,7 @@ Indentation (spaces) makes the blocks; "# " starts a comment; names and values g
 in any case; Junction means AndJunction and OrJunction.
 What a diagram shows, exactly one line (inside for each it is about the current element unless "of"/"from"):
   neighbourhood [of …] [depth 0-3] [incoming|outgoing|both], or with lines under it
-      "incoming all|<RelTypes>" / "outgoing all|<RelTypes>" (types followed at every step)
+      "incoming all|none|<RelTypes>" / "outgoing all|none|<RelTypes>" (types followed at every step; none: not walked)
   impact | dependencies [of …] [depth 1-10] [via <RelTypes>]
   elements …   paths [from …] to …   all <ElementType>   layer <strategy|business|application|technology|physical|
   motivation|implementation|other>   folder "Top/Sub"   relationships <RelType>   whole model
@@ -96,7 +96,7 @@ Selection: element | Type[, Type] [in folder "A/B"] [in layer x] [where <conditi
 Conditions: @P (set), not @P, @P = "v", @P != "v" (also when not set), @P contains "v", name = | != | contains "…",
   type = T, in folder "A/B", in layer x; and, or, not, brackets. Comparisons ignore case.
 Options (diagram or defaults): hide <ElementTypes, RelTypes, layer x, or "RelType|any from Type|any to Type|any">;
-  show only …; viewpoint "Application Cooperation"; only where @P [= | != | contains "v"]; label @P; colour by @P;
+  show only …; viewpoint "Application Cooperation"; only where @P [= | != | contains "v"] [and|or …] (and binds tighter, no brackets); label @P; colour by @P;
   language cs; nesting off|on|on with assignment|groupings|groupings with assignment; layout compact|balanced|
   readable; lines orthogonal|polyline|splines; bundle on|off; spacing 0.4-2.5; effort 1-50; documentation "…".
 """
